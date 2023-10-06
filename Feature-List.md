@@ -3,14 +3,14 @@
 NomNomRide, an UberEats clone, is a website for users to order food to their door.
 
 ## Users
-* new user can create an account
-* an existing user can login
+* New user can create an account
+* An existing user can login
 * A new user can click a demo button to try out the site's features without creating an account.
 
 ## Restaurants
-* an existing user can create/edit/delete a restaurant
-* users can view restaurants without being logged in
-* each restaurant has its own restaurant details page
+* An existing user can create/edit/delete a restaurant
+* Users can view restaurants without being logged in
+* Each restaurant has its own restaurant details page
 * Logged out users are directed to a page displaying a search bar for location of delivery
 
 ## Menu Items

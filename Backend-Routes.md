@@ -1,1 +1,40 @@
-backend
+# API Routes
+
+## Auth/Users
+* GET /login
+* POST /login
+* GET /signup
+* POST /signup
+
+## Restaurants
+* GET /restaurants
+* POST /restaurants
+* PUT /restaurants
+* DELETE /restaurants
+
+## Menu Items
+* GET /restaurants/:restaurantId/items
+* GET /restaurants/:restaurantId/items/:itemId
+* POST /restaurants/:restaurantId/items
+* PUT items/:itemId
+* DELETE items/:itemId
+
+## Shopping Cart
+* GET shopping-cart/:shopping-cartId
+* POST users/:userId/shopping-cart
+* PUT shopping-cart/:shopping-cartId
+* DELETE shopping-cart/:shopping-cartId
+
+## Reviews
+* GET /restaurants/:restaurantId/reviews
+* POST /restaurants/:restaurantId/reviews
+* PUT /reviews/:reviewId
+* DELETE /reviews/:reviewId
+* GET /users/:userId/reviews
+* GET reviews/:reviewId
+
+## Shopping Cart Items
+* GET shopping-cart/:shopping-cartId/shopping-cart-items
+* POST shopping-cart/shopping-cartId/shopping-cart-items
+* PUT shopping-cart-items/:shopping-cart-itemsId
+* DELETE shopping-cart-items/:shopping-cart-itemsId

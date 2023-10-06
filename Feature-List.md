@@ -1,6 +1,6 @@
 # MVP's
 
-NomNomRide, a UberEats clone, is a website for users to order food to their door.
+NomNomRide, an UberEats clone, is a website for users to order food to their door.
 
 ## Users
 * new user can create an account
@@ -32,4 +32,4 @@ NomNomRide, a UberEats clone, is a website for users to order food to their door
 * Users should be able to preform a "transaction" to complete their purchase.
 
 ## Shopping Cart Items
-* Users can modify a quantity of a shopping cart item
+* Users can modify the quantity of a shopping cart item

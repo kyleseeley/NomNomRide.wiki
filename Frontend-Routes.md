@@ -20,14 +20,14 @@ This page displays a signup form.
 
 ## `/`
 
-This page displays an input bar for a logged out user's current location and options to log in or sign up.
+This page displays an input bar for a logged out user's current location and options to log in or sign up. Once the user completes any action here, they will be redirected to the /restaurants page.
 
 * `GET /login`
 * `GET /signup`
 
 ## `/restaurants`
 
-This page displays a list of the restaurants available to the user and will be the first page a logged in user sees. This page also includes a nav bar, which allows the user to modify their shopping cart, login, and logout.
+This page displays a list of the restaurants available to the user and will be the first page a logged in user sees. This page also includes a nav bar, which allows the user to modify their shopping cart, signup, login, and logout.
 
 * `GET /restaurants`
 

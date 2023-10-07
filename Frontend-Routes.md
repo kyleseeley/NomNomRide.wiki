@@ -77,6 +77,6 @@ This will be the user account settings page where the user can manage all of the
 * `DELETE /shoppingCart`
 * `GET /shoppingCartItems/:shoppingCartItemId`
 * `PUT /shoppingCartItems/:shoppingCartItemId`
-* DELETE /shoppingCartItems/:shoppingCartItemId`
+* `DELETE /shoppingCartItems/:shoppingCartItemId`
 * `GET /login`
 * `GET /signup`

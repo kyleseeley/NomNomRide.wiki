@@ -8,9 +8,10 @@ This web app uses the following API routes to dynamically update the page to cre
 
 # Restaurants
 * GET /restaurants
+* GET /restaurants/:restaurantId
 * POST /restaurants
-* PUT /restaurants
-* DELETE /restaurants
+* PUT /restaurants/:restaurantId
+* DELETE /restaurants/:restaurantId
 
 # Menu Items
 * GET /restaurants/:restaurantId/items

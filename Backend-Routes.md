@@ -15,7 +15,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 # Menu Items
 * GET /restaurants/:restaurantId/items
-* GET /restaurants/:restaurantId/items/:itemId
+* GET /items/:itemId
 * POST /restaurants/:restaurantId/items
 * PUT items/:itemId
 * DELETE items/:itemId

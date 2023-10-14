@@ -4,7 +4,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * POST /login
 * POST /signup
 
-#User Routes
+# User Routes
 * GET /users/
 * GET /users/:userId
 * GET /users/:userId/reviews

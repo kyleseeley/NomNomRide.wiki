@@ -20,6 +20,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * POST /restaurants/:restaurantId/items
 * GET /restaurants/:restaurantId/reviews
 * POST /restaurants/:restaurantId/reviews
+* POST /restaurants/:restaurantId/shopping-cart
 
 # Menu Items
 * GET /items/:itemId

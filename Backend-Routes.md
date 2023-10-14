@@ -22,6 +22,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 # Shopping Cart
 * GET /shopping-cart/:shopping-cartId
+* POST /shopping-cart/:shopping-cartId/shopping-cart-items
 * DELETE /shopping-cart/:shopping-cartId
 
 # Reviews
@@ -34,6 +35,5 @@ This web app uses the following API routes to dynamically update the page to cre
 
 # Shopping Cart Items
 * GET /shopping-cart/:shopping-cartId/shopping-cart-items
-* POST /shopping-cart/:shopping-cartId/shopping-cart-items
 * PUT /shopping-cart-items/:shopping-cart-itemsId
 * DELETE /shopping-cart-items/:shopping-cart-itemsId

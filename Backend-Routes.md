@@ -3,6 +3,7 @@ This web app uses the following API routes to dynamically update the page to cre
 # Auth/Users
 * POST /login
 * POST /signup
+* GET /logout
 
 # User Routes
 * GET /users/

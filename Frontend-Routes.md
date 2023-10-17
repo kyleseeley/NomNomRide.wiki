@@ -60,6 +60,12 @@ This page will be where the user can create a new menu item for their restaurant
 
 * `POST /menuItems`
 
+## /search
+
+This page will display the search results if a user searches for a particular restaurant name.
+
+* `GET /restaurants`
+
 ## /session
 
 This will be the user account settings page where the user can manage all of their user information, reviews, and restaurants. This page also includes a nav bar, which allows the user to modify their shopping cart, login, and logout.

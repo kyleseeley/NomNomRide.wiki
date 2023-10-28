@@ -25,19 +25,19 @@ This page displays an input bar for a logged out user's current location and opt
 * `GET /login`
 * `GET /signup`
 
-## `/restaurants`
+## `/`
 
 This page displays a list of the restaurants available to the user and will be the first page a logged in user sees. This page also includes a nav bar, which allows the user to modify their shopping cart, signup, login, and logout.
 
-* `GET /restaurants`
+* `GET /`
 
-## `/restaurants/:restaurantId`
+## `/:restaurantId`
 
 This page displays restaurant details as well as the menu and reviews for a restaurant. This page also includes a nav bar, which allows the user to modify their shopping cart, login, and logout.
 
-* `GET /restaurants/:restaurantId/reviews`
-* `GET /restaurants/:restaurantId/menuItems`
-* `POST /restaurants/:restaurantId/reviews`
+* `GET /:restaurantId/reviews`
+* `GET /:restaurantId/menuItems`
+* `POST /:restaurantId/reviews`
 * `PUT /reviews/:reviewId`
 * `DELETE /reviews/:reviewId`
 
@@ -48,17 +48,35 @@ This page will be where the user enters their payment information.
 * `GET /shoppingCart`
 * `GET /session`
 
-## /restaurants/new
+## /restaurantId/manage
 
-This page will be where the user can create a new restaurant.
+This page will be where the user can manage(get/edit/delete) his restaurants by id.
 
-* `POST /restaurants`
+* `GET /restaurantId`
+* `PUT /restaurantId`
+* `DELETE /restaurantId`
 
-## /menuItems/new
+## /new
 
-This page will be where the user can create a new menu item for their restaurant.
+This page will be where the owner can create a new restaurant.
+
+* `POST /`
+
+## /restaurantId/manage/items
+
+This page will be where the user can get all items, manage(edit/delete) a menu item for their restaurant.
+
+* `GET /restaurantId/menuItems`
+* `PUT /menuItems/menuItemId`
+* `DELETE /menuItems/menuItemId`
+
+
+## /restaurantId/menuItems/new
+
+This page will be where the user can create a menu item for their restaurant.
 
 * `POST /menuItems`
+
 
 ## /search
 
